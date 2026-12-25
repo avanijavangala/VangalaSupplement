@@ -1,0 +1,9 @@
+Stage,Remaining
+"TCE entries, Sectors 1-90","318,002"
+Unique TIC identifiers,"63,471"
+Pass catalogue-level selection (Table 1),"20,857"
+Two or more sectors of usable photometry,"17,127"
+Detected on Channel A,262
+"Within the known Teq range (1,743-2,203 K)",36
+Survive stellar parameter checks and catalogue crossmatch (Appendix B),3
+Retained after discounting a close companion,2

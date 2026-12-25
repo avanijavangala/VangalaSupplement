@@ -1,0 +1,55 @@
+
+MORPHOLOGY COMPLETENESS STATEMENT
+==========================================================================
+generated 2026-11-28 22:39:51
+injections: 900   hosts: 66   families: 9
+
+depth           0.0002  0.0004  0.0010  0.0020  0.0050
+family                                                
+trailing          0.20    0.20    0.40    0.65    0.65
+leading           0.05    0.30    0.45    0.50    0.75
+dual              0.25    0.25    0.45    0.55    0.80
+symmetric         0.05    0.15    0.50    0.45    0.55
+intermittent      0.10    0.20    0.20    0.35    0.55
+variable_tail     0.05    0.55    0.55    0.40    0.80
+variable_depth    0.15    0.40    0.60    0.50    0.80
+shallow           0.05    0.30    0.60    0.60    0.85
+long_period       0.10    0.25    0.30    0.35    0.50
+
+MEAN PER FAMILY
+family
+trailing          0.42
+leading           0.41
+dual              0.46
+symmetric         0.34
+intermittent      0.28
+variable_tail     0.47
+variable_depth    0.49
+shallow           0.48
+long_period       0.30
+
+WHAT THIS PIPELINE CANNOT DETECT
+  essentially blind (< 20%): none
+  poor sensitivity (20-50%): trailing, leading, dual, symmetric, intermittent, variable_tail, variable_depth, shallow, long_period
+
+HOW TO REPORT A NULL RESULT WITH THIS
+  A null result constrains only the morphologies where completeness is high.
+  For families listed above as blind or poor, the search places no meaningful
+  constraint, and the correct statement is that the sensitivity was
+  insufficient rather than that no objects exist.
+
+  Quote the per-family numbers, not a single average. A single average across
+  families is dominated by whichever families happen to be in the grid and is
+  not a meaningful summary.
+
+WHY THESE FAMILIES
+  trailing        the known morphology; all four published objects
+  leading         radiation pressure below the backflow threshold
+  dual            observed in BD+05 4868 Ab, both tails contributing
+  symmetric       short grain lifetime keeps dust near the planet
+  intermittent    limit-cycle mass loss (Perez-Becker and Chiang 2013)
+  variable_tail   grain size or production rate drifting over years
+  variable_depth  the defining observational signature of this class
+  shallow         small dust production or a larger host star
+  long_period     cooler disintegrators beyond the known period range
+==========================================================================
